@@ -1,6 +1,6 @@
 # Resources
 
-## Session
+## 1. Session
 
 ### POST
 
@@ -56,7 +56,7 @@ DELETE /session/{sessionId}
 
 Responce: OK/NotOK.
 
-## Session.Operation
+## 2. Session.Operation
 
 ### POST
 
