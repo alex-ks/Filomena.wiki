@@ -5,7 +5,7 @@
 ### POST
 
 ```HTTP
-POST /session/{sessionId}
+POST /session
 
 {
     "computationGraph" : {},
@@ -14,7 +14,7 @@ POST /session/{sessionId}
 }
 ```
 
-Execution can be refused, for example - because of impossible constraints.
+Execution can be refused, for example - because of impossible constraints. If not, method returns Id of created session.
 For budget it's recommended to use [decimal](https://docs.microsoft.com/en-us/dotnet/articles/csharp/language-reference/keywords/decimal) type or equivalent.
 
 Computation graph structure is described in [Entities](https://github.com/alex-ks/Filomena/wiki/Entities) wiki page.
