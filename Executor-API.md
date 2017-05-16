@@ -1,0 +1,95 @@
+# Resources
+
+## Session
+
+### POST
+
+```HTTP
+POST /session/{sessionId}
+
+{
+    "computationGraph" : {},
+    "deadline" : "{DateTime}",
+    "budget" : 0.0 // decimal
+}
+```
+
+Execution can be refused, for example - because of impossible constraints.
+
+### PUT
+
+```HTTP
+PUT /session/{sessionId}
+
+{
+    "deadline" : "{DateTime}",
+    "budget" : 0.0 // decimal
+}
+```
+(All parameters of post except computation graph)
+
+### GET
+
+```HTTP
+GET /session/{sessionId}
+```
+
+Response (Graph diff):
+```JS
+{
+    "operations" : [
+        { "id": 0, "status": "smth" } // Awaits/Running/Completed/Abourted/Failed
+    ],
+    "mnemonicsTable" : {
+        "A" : {} // Value
+    }
+}
+```
+
+### DELETE
+
+```HTTP
+DELETE /session/{sessionId}
+```
+
+Responce: OK/NotOK.
+
+## Session.Operation
+
+### POST
+
+Not implemented.
+
+### PUT
+
+```HTTP
+PUT /session/{sessionId}/operation/{operationId}
+
+{
+    "status": "...",
+    "result": "..."
+}
+```
+
+Result is a tuple of all operation's outputs' values. Tuple's members use mnemonics table values' syntax.
+Status or result may be omitted.
+
+### GET
+
+```HTTP
+GET /session/{sessionId}/operation/{operationId}
+```
+
+Response:
+```JS
+{
+    "status": "...",
+    "result": "..."
+}
+```
+
+Result is present only if operation execution is successfully completed. Result uses the same rules as PUT.
+
+### DELETE 
+
+Not implemented.
