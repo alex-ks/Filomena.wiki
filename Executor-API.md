@@ -65,6 +65,8 @@ Not implemented.
 
 ### PUT
 
+Should be used to set a status or result of operation which is not handled by the executor.
+
 ```HTTP
 PUT /session/{sessionId}/operation/{operationId}
 
