@@ -10,11 +10,12 @@ POST /session/{sessionId}
 {
     "computationGraph" : {},
     "deadline" : "{DateTime}",
-    "budget" : 0.0 // decimal
+    "budget" : 0.0
 }
 ```
 
 Execution can be refused, for example - because of impossible constraints.
+For budget it's recommended to use [decimal](https://docs.microsoft.com/en-us/dotnet/articles/csharp/language-reference/keywords/decimal) type or equivalent.
 
 Computation graph structure is described in [Entities](https://github.com/alex-ks/Filomena/wiki/Entities) wiki page.
 
@@ -25,7 +26,7 @@ PUT /session/{sessionId}
 
 {
     "deadline" : "{DateTime}",
-    "budget" : 0.0 // decimal
+    "budget" : 0.0
 }
 ```
 (All parameters of post except computation graph)
