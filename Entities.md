@@ -1,4 +1,4 @@
-### DataType
+### 1. DataType
 
 ```JS
 {
@@ -7,7 +7,7 @@
 }
 ```
 
-### Operation
+### 2. Operation
 
 ```JS
 {
@@ -18,7 +18,7 @@
 }    
 ```
 
-### MnemonicsValue
+### 3. MnemonicsValue
 
 ```JS
 {
@@ -27,7 +27,7 @@
 }
 ```
 
-### ComputationGraph
+### 4. ComputationGraph
 
 ```JS
 {
