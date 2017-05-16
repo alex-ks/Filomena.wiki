@@ -44,7 +44,7 @@ Response (Graph diff):
         { "id": 0, "status": "smth" } // Awaits/Running/Completed/Abourted/Failed
     ],
     "mnemonicsTable" : {
-        "A" : {} // Value
+        "A" : "..." // Value
     }
 }
 ```
