@@ -16,6 +16,8 @@ POST /session/{sessionId}
 
 Execution can be refused, for example - because of impossible constraints.
 
+Computation graph structure is described in [Entities](https://github.com/alex-ks/Filomena/wiki/Entities) wiki page.
+
 ### PUT
 
 ```HTTP
