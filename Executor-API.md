@@ -18,7 +18,7 @@ Execution can be refused, for example - because of impossible constraints. If no
 
 ```JS
 {
-    "sessionId": 0
+    "sessionId": "nguid"
 }
 ```
 
